@@ -1,0 +1,12 @@
+.login-box {
+    -fx-background-color: rgba(0, 0, 0, 0.6);
+    -fx-padding: 30;
+    -fx-background-radius: 10;
+    -fx-alignment: center;
+}
+
+.titulo {
+    -fx-font-size: 20px;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}

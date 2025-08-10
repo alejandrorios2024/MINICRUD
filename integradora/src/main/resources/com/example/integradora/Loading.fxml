@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Pos?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.StackPane?>
+
+<StackPane prefHeight="600" prefWidth="800" xmlns="http://javafx.com/javafx/17.0.12"
+           xmlns:fx="http://javafx.com/fxml/1">
+    <VBox alignment="CENTER" spacing="20">
+        <ImageView fitHeight="150" fitWidth="150" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@camion.png"/>
+            </image>
+        </ImageView>
+        <Label text="Iniciando sesión..." styleClass="loading-text"/>
+    </VBox>
+</StackPane>
