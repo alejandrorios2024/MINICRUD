@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+
+<VBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.botonesespecial.HelloController"
+      spacing="10" alignment="CENTER" prefWidth="300" prefHeight="250">
+
+    <TextField fx:id="txt1" promptText="Ingresa primer numero"/>
+    <TextField fx:id="txt2" promptText="Ingresa segundo numero"/>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="Sumar" onAction="#onSumarClick"/>
+        <Button text="Restar" onAction="#onRestarClick"/>
+    </HBox>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="Multiplicar" onAction="#onMultiplicarClick"/>
+        <Button text="Dividir" onAction="#onDividirClick"/>
+    </HBox>
+
+    <Label fx:id="lblResultado" text="Resultado aqui"/>
+</VBox>
